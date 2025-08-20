@@ -1,0 +1,89 @@
+# Core ML/AI Libraries
+tensorflow==2.13.0
+torch==2.0.1
+scikit-learn==1.3.0
+numpy==1.24.3
+pandas==2.0.3
+matplotlib==3.7.2
+seaborn==0.12.2
+
+# Deep Learning and Neural Networks
+keras==2.13.1
+transformers==4.31.0
+sentence-transformers==2.2.2
+
+# Network Analysis and Security
+scapy==2.5.0
+pyshark==0.6.0
+netfilterqueue==1.1.0
+
+# Data Processing and Analysis
+apache-kafka==2.8.2
+redis==4.6.0
+pymongo==4.4.1
+sqlalchemy==2.0.19
+
+# Web Framework and API
+fastapi==0.100.1
+uvicorn==0.23.2
+websockets==11.0.3
+requests==2.31.0
+
+# Security and Cryptography
+cryptography==41.0.3
+pycryptodome==3.18.0
+passlib==1.7.4
+python-jose==3.3.0
+
+# Monitoring and Logging
+prometheus-client==0.17.1
+structlog==23.1.0
+python-json-logger==2.0.7
+
+# Testing and Development
+pytest==7.4.0
+pytest-asyncio==0.21.1
+black==23.7.0
+flake8==6.0.0
+mypy==1.5.1
+
+# Utilities
+python-dotenv==1.0.0
+pydantic==2.1.1
+click==8.1.7
+tqdm==4.65.0
+joblib==1.3.1
+
+# Healthcare Specific
+hl7==0.4.4
+fhirclient==3.2.0
+dicom==2.3.1
+
+# Anomaly Detection
+isolation-forest==0.1.0
+pyod==1.1.0
+elliptic-envelope==0.1.0
+
+# Time Series Analysis
+statsmodels==0.14.0
+prophet==1.1.4
+arch==6.2.0
+
+# Natural Language Processing
+nltk==3.8.1
+spacy==3.6.0
+textblob==0.17.1
+
+# Visualization
+plotly==5.15.0
+bokeh==3.2.2
+dash==2.11.1
+
+# Performance and Optimization
+numba==0.57.1
+cython==3.0.4
+psutil==5.9.5
+
+# Environment Management
+virtualenv==20.24.0
+pip-tools==7.3.0 
